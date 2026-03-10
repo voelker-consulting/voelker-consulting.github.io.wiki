@@ -21,10 +21,16 @@
 
 ## Zugang
 - Zugang über Hetzner Web-Konsole
-- SSH Key: noch einzurichten
+- SSH Key: eingerichtet
 
-## Nächste Schritte
-- [ ] Docker Compose mit Weaviate + n8n aufsetzen
-- [ ] SSH Key einrichten
-- [ ] Weaviate Daten importieren
-- [ ] n8n Workflow migrieren
+## Docker Stack starten
+cd /root/stack && docker-compose up -d
+
+## Status 10.03.2026
+- n8n: läuft ✓ http://178.104.31.25:5678
+- Weaviate: läuft ✓ http://178.104.31.25:8080
+- SSH Zugang: ssh root@178.104.31.25
+
+## Wichtig
+- PowerShell für SSH bevorzugt (nicht Hetzner Web-Konsole)
+- N8N_SECURE_COOKIE: false (wichtig sonst Login-Fehler)
