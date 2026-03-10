@@ -30,6 +30,7 @@ cd /root/stack && docker-compose up -d
 - n8n: läuft ✓ http://178.104.31.25:5678
 - Weaviate: läuft ✓ http://178.104.31.25:8080
 - SSH Zugang: ssh root@178.104.31.25
+- L9RqfgeV4Rwx
 
 ## Wichtig
 - PowerShell für SSH bevorzugt (nicht Hetzner Web-Konsole)
