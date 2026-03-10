@@ -35,3 +35,9 @@ cd /root/stack && docker-compose up -d
 ## Wichtig
 - PowerShell für SSH bevorzugt (nicht Hetzner Web-Konsole)
 - N8N_SECURE_COOKIE: false (wichtig sonst Login-Fehler)
+
+## Docker Compose Änderungen
+- Weaviate auf 1.27.0 aktualisiert
+- gRPC Port 50051 hinzugefügt (Pflicht für weaviate-client v4)
+- text2vec-transformers als lokales Embedding-Modell (kein OpenAI nötig)
+- t2v-transformers Container hinzugefügt
