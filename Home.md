@@ -38,13 +38,6 @@ Einen automatischen EU AI Act Compliance-Agenten:
 | Hetzner Server | https://console.hetzner.cloud |
 | Azure Portal | https://portal.azure.com |
 
-## Monatliche Kosten
-| Service | Kosten |
-|---|---|
-| Hetzner Server (CPX22) | 5,99€/Monat |
-| Claude API (Anthropic) | ~2-5€/Monat (nutzungsabhängig) |
-| Gesamt | ~8-11€/Monat |
-
 ## Wichtige Ablaufdaten
 | Was | Wann |
 |---|---|
