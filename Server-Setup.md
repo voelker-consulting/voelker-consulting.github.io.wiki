@@ -24,8 +24,7 @@
 ## Zugang zum Server
 
 ### Option 1: SSH per PowerShell (bevorzugt)
-ssh root@178.104.31.25
-L9RqfgeV4Rwx
+ssh root@....
 
 ### Option 2: Hetzner Web-Konsole (Notfall)
 1. console.hetzner.cloud aufrufen
