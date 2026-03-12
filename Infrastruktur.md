@@ -5,7 +5,7 @@
 | Service | URL / Adresse | Zugangsdaten | Zweck |
 |---|---|---|---|
 | Hetzner Server | 178.104.31.25 | SSH: root + Passwort | Server |
-| n8n | https://n8n.svetlana-voelker.de | admin / n8nadmin123 | Automatisierung |
+| n8n | https://n8n.svetlana-voelker.de | consulting@svetlana-voelker.de / P: Bitwarden | Automatisierung |
 | Weaviate | http://178.104.31.25:8080 | kein Login nötig | Vektordatenbank |
 | Landing Page | https://voelker-consulting.github.io | GitHub Login | Website |
 | GitHub | github.com/voelker-consulting | GitHub Account | Code + Wiki |
