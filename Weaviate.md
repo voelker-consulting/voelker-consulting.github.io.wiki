@@ -1,28 +1,43 @@
 # Weaviate – Self-Hosted (Hetzner Server)
 
-## Warum Self-Hosted?
-- Unabhängig von Cloud-Abos (Weaviate Cloud lief nur 14 Tage kostenlos)
-- 24/7 verfügbar
-- DSGVO-konform (Daten in Deutschland)
-- Kein OpenAI für Embeddings nötig
-- Kosten bereits in 5,99€/Monat Hetzner enthalten
+## Was ist Weaviate?
+Vektordatenbank – speichert Texte als mathematische Vektoren.
+Dadurch ist semantische Suche möglich:
+nicht "wo steht genau dieses Wort?" sondern "was bedeutet das?".
 
-## Konfiguration
-- Version: 1.27.0
-- Port REST: 8080
-- Port gRPC: 50051
-- Vectorizer: text2vec-transformers (self-hosted, kein OpenAI)
-- Modell: sentence-transformers-multi-qa-MiniLM-L6-cos-v1
+## Technische Details
+| Eigenschaft | Wert |
+|---|---|
+| Version | 1.27.0 |
+| Port REST | 8080 |
+| Port gRPC | 50051 |
+| Vectorizer | text2vec-transformers (lokal, kein OpenAI) |
+| Embedding-Modell | sentence-transformers-multi-qa-MiniLM-L6-cos-v1 |
+| Speicherort | Docker Volume: stack_weaviate_data |
 
-## Collection: AIActChunk
-- Artikel: 113
-- Chunks: 312
-- Chunk-Größe: 1500 Zeichen
-- Overlap: 200 Zeichen
+## Collections (Datenbanken)
+| Name | Beschreibung | Seite |
+|---|---|---|
+| AIActChunk | EU AI Act Artikel | [EU-AI-Act-Daten](Weaviate-EU-AI-Act) |
 
-## Import
-python3 /root/stack/import_chunk.py
+## Weaviate prüfen
+### Läuft Weaviate?
+curl http://localhost:8080/v1/meta
+
+### Schema vorhanden?
+curl http://localhost:8080/v1/schema
 
 ## Troubleshooting
-- "leader not found" → docker volume rm stack_weaviate_data && docker-compose up -d
-- gRPC Fehler → Port 50051 in docker-compose.yml prüfen
+
+### "leader not found"
+Tritt auf nach: Server-Neustart, fehlerhaftem Shutdown.
+Lösung (löscht alle Daten!):
+cd /root/stack
+docker-compose down
+docker volume rm stack_weaviate_data
+docker-compose up -d
+sleep 30 && python3 /root/stack/import_chunk.py
+
+### "no schema present"
+Collection fehlt → Import-Script ausführen:
+python3 /root/stack/import_chunk.py
