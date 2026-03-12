@@ -41,3 +41,25 @@ cd /root/stack && docker-compose up -d
 - gRPC Port 50051 hinzugefügt (Pflicht für weaviate-client v4)
 - text2vec-transformers als lokales Embedding-Modell (kein OpenAI nötig)
 - t2v-transformers Container hinzugefügt
+
+## n8n über Domain erreichbar
+- URL: https://n8n.svetlana-voelker.de
+- nginx als Reverse Proxy eingerichtet
+- SSL Zertifikat: Let's Encrypt (läuft ab 09.06.2026, erneuert sich automatisch)
+
+## Troubleshooting: Weaviate "leader not found"
+Wenn curl http://localhost:8080/v1/schema den Fehler "leader not found" zeigt:
+
+cd /root/stack
+docker-compose down
+docker volume rm stack_weaviate_data
+docker-compose up -d
+sleep 30 && python3 /root/stack/import_chunk.py
+
+Achtung: Volume löschen löscht alle Weaviate-Daten!
+Deshalb danach immer import_chunk.py ausführen.
+
+Wann passiert das?
+- Nach Server-Neustart
+- Nach fehlerhaftem Shutdown
+- Nach docker-compose down mit alten Volumes
