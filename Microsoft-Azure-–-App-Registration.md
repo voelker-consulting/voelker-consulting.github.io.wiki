@@ -42,8 +42,8 @@ In der App-Übersicht findest du:
 In n8n → Credentials → Microsoft Outlook OAuth2:
 - Access Token URL: https://login.microsoftonline.com/67f1784a-a375-48e0-89b6-81ff338065d1/oauth2/v2.0/token
 - Client ID: febb9703-072b-47a2-9d0f-6f11934c0f18
-- Wert: wmo8Q~Pp2fruAoLMN-CpM4RRAcZ3L6E3KPtDAa95
-- Client Secret: 8280f8c4-6bc9-422f-85e3-edbcbf80ff9a
+- Wert: Bitwarden
+- Client Secret: Bitwarden
 - Dann "Connect my account" klicken und mit consulting@svetlana-voelker.de anmelden
 
 ## Troubleshooting
