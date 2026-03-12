@@ -101,3 +101,24 @@ sentence-transformers-multi-qa-MiniLM-L6-cos-v1
    - Outlook Send → SMTP Node
    - IMAP Server: imap.ionos.de Port 993
    - SMTP Server: smtp.ionos.de Port 587
+
+---
+
+## 11.03.2026 – Dokumentationssystem
+**Entscheidung:** GitHub Wiki für technische Doku
+
+**Optionen die wir hatten:**
+- Obsidian (lokal, privat)
+- Notion (online, strukturiert)
+- GitHub Wiki (beim Code, öffentlich)
+
+**Warum GitHub Wiki:**
+- Direkt beim Repository
+- Versioniert (man sieht was wann geändert wurde)
+- Kostenlos
+- Für andere lesbar (falls jemand übernehmen muss)
+
+**Obsidian zusätzlich für:**
+- Persönliche Notizen
+- Entscheidungen die nicht öffentlich sein sollen
+- Inhalte die später automatisch dokumentiert werden sollen
