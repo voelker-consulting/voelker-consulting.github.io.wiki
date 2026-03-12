@@ -13,7 +13,7 @@ Diese Dokumentation beschreibt die komplette technische Infrastruktur von Völke
 - [Weaviate](Weaviate)
 - [n8n Workflows](n8n-Workflows)
 - [EU AI Act Agent](EU-AI-Act-Agent)
-- [Microsoft Azure]([Microsoft Azure](Microsoft-Azure--App-Registration))
+- [Microsoft Azure](Microsoft-Azure--App-Registration))
 - [Infrastruktur-Übersicht](Infrastruktur)
 - [Entscheidungslog](Entscheidungslog)
 - [Roadmap](Roadmap)
