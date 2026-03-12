@@ -38,16 +38,4 @@ Einen automatischen EU AI Act Compliance-Agenten:
 | Hetzner Server | https://console.hetzner.cloud |
 | Azure Portal | https://portal.azure.com |
 
-## Wichtige Ablaufdaten
-| Was | Wann |
-|---|---|
-| Microsoft 365 Business Basic | 01.04.2026 → dann Ionos IMAP/SMTP |
-| Azure Client Secret | 10.03.2028 |
-| SSL Zertifikat (Let's Encrypt) | 09.06.2026 (erneuert sich automatisch) |
-
-## Aktuelle Infrastruktur
-- Server: Hetzner CPX22, Nürnberg
-- IP: 178.104.31.25
-- OS: Ubuntu 24.04
-- Stack: Docker, Weaviate, n8n
 
