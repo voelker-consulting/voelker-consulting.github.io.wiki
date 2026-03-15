@@ -17,6 +17,7 @@ Diese Dokumentation beschreibt die komplette technische Infrastruktur von Völke
 - [Infrastruktur-Übersicht](Infrastruktur)
 - [Entscheidungslog](Entscheidungslog)
 - [Roadmap](Roadmap)
+- [Webseiten auf Hetzner erstellen](Webseiten-auf-Hetzner)
 
 ## Was habe ich gebaut?
 Einen automatischen EU AI Act Compliance-Agenten:
